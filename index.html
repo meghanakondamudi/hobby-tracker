@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Breeze | My Hobby Sanctuary</title>
+    <style>
+        :root {
+            --ocean-blue: #4080d4;
+            --wave-foam: #e8f4fc;
+            --deep-sea: #2a5a8a;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--wave-foam);
+            padding-bottom: 20px;
+        }
+        
+        h1, h2, h3 {
+            color: var(--ocean-blue);
+            font-weight: 300;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .emoji-header {
+            font-size: 2rem;
+            letter-spacing: 10px;
+            color: var(--ocean-blue);
+            opacity: 0.8;
+            margin: 15px 0;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--ocean-blue);
+            padding: 8px 15px;
+            border: 1px solid var(--wave-foam);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            background-color: var(--wave-foam);
+        }
+        
+        .hobby-section {
+            margin-bottom: 50px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        
+        .hobby-card {
+            background-color: var(--wave-foam);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background-color: white;
+            border-radius: 4px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background-color: var(--ocean-blue);
+            width: 0%;
+        }
+        
+        .tracker-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        input, textarea, select {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        
+        button {
+            background-color: var(--ocean-blue);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: var(--deep-sea);
+        }
+        
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .currently {
+            font-style: italic;
+            color: var(--deep-sea);
+            margin: 10px 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: var(--ocean-blue);
+            border-top: 1px solid var(--wave-foam);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ocean Breeze</h1>
+        <div class="emoji-header">🍓🌊🍹🧊⛱️</div>
+        <p>A minimalist sanctuary for tracking the hobbies that bring you joy</p>
+    </header>
+    
+    <nav>
+        <a href="#reading">Reading</a>
+        <a href="#writing">Writing</a>
+        <a href="#coloring">Coloring</a>
+        <a href="#soundscapes">Soundscapes</a>
+        <a href="#stats">Stats</a>
+    </nav>
+    
+    <section id="reading" class="hobby-section">
+        <h2>📚 Reading Nook</h2>
+        <div class="hobby-card">
+            <h3>Currently Reading</h3>
+            <p class="currently">"The Midnight Library" by Matt Haig</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 45%"></div>
+            </div>
+            <p>45% completed</p>
+            
+            <form class="tracker-form">
+                <label for="book-title">Book Title</label>
+                <input type="text" id="book-title" placeholder="What are you reading?">
+                
+                <label for="book-progress">Progress (%)</label>
+                <input type="number" id="book-progress" min="0" max="100" placeholder="0-100">
+                
+                <label for="book-notes">Notes</label>
+                <textarea id="book-notes" placeholder="Thoughts, quotes, reflections..."></textarea>
+                
+                <button type="submit">Update Reading Log</button>
+            </form>
+        </div>
+        
+        <div class="hobby-card">
+            <h3>Reading List</h3>
+            <ul>
+                <li>"Braiding Sweetgrass" - Robin Wall Kimmerer</li>
+                <li>"This Is How You Lose the Time War" - Amal El-Mohtar</li>
+                <li>"The Anthropocene Reviewed" - John Green</li>
+            </ul>
+        </div>
+    </section>
+    
+    <section id="writing" class="hobby-section">
+        <h2>✍️ Commonplace Book</h2>
+        <div class="hobby-card">
+            <h3>Recent Entries</h3>
+            <ul>
+                <li>June 12: Collected thoughts on solitude</li>
+                <li>June 8: Poem about ocean waves</li>
+                <li>June 3: Quotes from "The Sea, The Sea"</li>
+            </ul>
+            
+            <form class="tracker-form">
+                <label for="entry-date">Date</label>
+                <input type="date" id="entry-date">
+                
+                <label for="entry-title">Title/Theme</label>
+                <input type="text" id="entry-title" placeholder="What's this entry about?">
+                
+                <label for="entry-content">Content</label>
+                <textarea id="entry-content" rows="5" placeholder="Write your thoughts, quotes, musings..."></textarea>
+                
+                <button type="submit">Add Entry</button>
+            </form>
+        </div>
+    </section>
+    
+    <section id="coloring" class="hobby-section">
+        <h2>🎨 Coloring Corner</h2>
+        <div class="hobby-grid">
+            <div class="hobby-card">
+                <h3>Current Project</h3>
+                <p>Ocean Mandala</p>
+                <p>Time spent: 3.5 hours</p>
+                <button>Log Coloring Session</button>
+            </div>
+            
+            <div class="hobby-card">
+                <h3>Completed Pages</h3>
+                <ul>
+                    <li>Forest Animals (June 10)</li>
+                    <li>Geometric Patterns (May 28)</li>
+                    <li>Botanical Garden (May 15)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <section id="soundscapes" class="hobby-section">
+        <h2>🎧 Soundscapes</h2>
+        <div class="hobby-grid">
+            <div class="hobby-card">
+                <h3>ASMR Log</h3>
+                <p>Recent favorites:</p>
+                <ul>
+                    <li>Ocean wave sounds</li>
+                    <li>Page turning whispers</li>
+                    <li>Rain on window</li>
+                </ul>
+            </div>
+            
+            <div class="hobby-card">
+                <h3>Music Rotation</h3>
+                <p>Currently listening:</p>
+                <p class="currently">"Alchemy" - Taylor Swift</p>
+                <p>"Birthplace" - Novo Amor</p>
+                <p>"Holocene" - Bon Iver</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="stats" class="hobby-section">
+        <h2>📊 Monthly Stats</h2>
+        <div class="hobby-card">
+            <h3>June 2024 Overview</h3>
+            <p>Books read: 2</p>
+            <p>Commonplace entries: 7</p>
+            <p>Coloring hours: 8</p>
+            <p>ASMR sessions: 12</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>Ocean Breeze &copy; 2024 | A cozy digital sanctuary</p>
+        <p>Made with 🌊 and 🎶</p>
+    </footer>
+</body>
+</html>
